@@ -3,6 +3,10 @@
   "name": "net.getgemini/region-checker",
   "title": "Gemini & Antigravity Region Checker",
   "description": "Check if your Google account country can use Gemini and Antigravity, and how to correct it.",
+  "repository": {
+    "url": "https://github.com/lixiaofei162-code/getgemini-region-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://getgemini.net/",
   "version": "0.1.0",
   "packages": [
@@ -10,7 +14,9 @@
       "registryType": "npm",
       "identifier": "getgemini-region-mcp",
       "version": "0.1.0",
-      "transport": { "type": "stdio" }
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
