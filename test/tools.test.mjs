@@ -111,7 +111,8 @@ test('对外文字没有禁用词，也没有个人信息', () => {
   const banned = [/vpn/i, /翻墙/, /梯子/, /国内/, /崇祯/, /\/Users\//, /kaze/i, /li1320/i, /lixiaofei/i, /lawjsph/i, /@gmail\.com/i, /陈小饭/];
   for (const f of ownFiles(ROOT)) {
     if (f.endsWith('tools.test.mjs')) continue;
-    const t = readFileSync(f, 'utf8');
+    // 老板 12-07 定仓库放在这个 GitHub 账号，只放行这一个仓库地址
+    const t = readFileSync(f, 'utf8').replaceAll('github.com/lixiaofei162-code/getgemini-region-mcp', 'github.com/REPO');
     for (const b of banned) assert.doesNotMatch(t, b, `${f} 含有 ${b}`);
   }
 });
