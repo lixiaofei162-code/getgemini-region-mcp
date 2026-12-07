@@ -7,7 +7,7 @@
     "test": "test"
   },
   "scripts": {
-    "test": "node --test test/"
+    "test": "node --test test/tools.test.mjs test/server.test.mjs"
   },
   "keywords": [
     "mcp",
