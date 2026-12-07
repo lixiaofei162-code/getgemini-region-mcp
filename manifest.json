@@ -1,0 +1,39 @@
+{
+  "manifest_version": "0.3",
+  "name": "getgemini-region-mcp",
+  "display_name": "Gemini & Antigravity Region Checker",
+  "version": "0.1.0",
+  "description": "Check if your Google account country can use Gemini and Antigravity, and how to correct it.",
+  "long_description": "Check which Google account regions can use Gemini and Google Antigravity, see which country your network appears to be in, and get the official steps to correct your Google account country. By getgemini.net.",
+  "author": {
+    "name": "getgemini.net",
+    "email": "dev@getgemini.net",
+    "url": "https://getgemini.net/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lixiaofei162-code/getgemini-region-mcp.git"
+  },
+  "homepage": "https://getgemini.net/",
+  "support": "https://github.com/lixiaofei162-code/getgemini-region-mcp/issues",
+  "icon": "assets/logo-400.png",
+  "license": "MIT",
+  "keywords": ["gemini", "antigravity", "google", "region", "country"],
+  "server": {
+    "type": "node",
+    "entry_point": "src/server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/src/server.js"]
+    }
+  },
+  "tools": [
+    {"name": "check_region_availability", "description": "Check whether a country or region can use Gemini and Antigravity."},
+    {"name": "check_network_location", "description": "Look up which country the current network appears to be in."},
+    {"name": "get_region_change_guide", "description": "Official steps to correct the country associated with a Google account."},
+    {"name": "get_tools_and_links", "description": "Links to the Region Checker extension and guides from getgemini.net."}
+  ],
+  "compatibility": {
+    "runtimes": { "node": ">=18.0.0" }
+  }
+}
