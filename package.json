@@ -1,0 +1,41 @@
+{
+  "name": "getgemini-region-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: check which Google account regions can use Gemini and Antigravity, see your network location, and get the official steps to correct your Google account country. By getgemini.net.",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gemini",
+    "antigravity",
+    "google",
+    "region",
+    "country"
+  ],
+  "author": "getgemini.net",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "bin": {
+    "getgemini-region-mcp": "src/server.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://getgemini.net/",
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "net.getgemini/region-checker"
+}

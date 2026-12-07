@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.getgemini/region-checker",
+  "title": "Gemini & Antigravity Region Checker",
+  "description": "Check if your Google account country can use Gemini and Antigravity, and how to correct it.",
+  "websiteUrl": "https://getgemini.net/",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "getgemini-region-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
