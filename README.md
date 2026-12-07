@@ -30,7 +30,7 @@ Add this to `claude_desktop_config.json`:
   "mcpServers": {
     "getgemini-region": {
       "command": "npx",
-      "args": ["-y", "getgemini-region-mcp"]
+      "args": ["-y", "github:lixiaofei162-code/getgemini-region-mcp"]
     }
   }
 }
@@ -39,12 +39,20 @@ Add this to `claude_desktop_config.json`:
 ### Claude Code
 
 ```bash
-claude mcp add getgemini-region -- npx -y getgemini-region-mcp
+claude mcp add getgemini-region -- npx -y github:lixiaofei162-code/getgemini-region-mcp
 ```
 
 ### Cursor, Windsurf, VS Code and other MCP clients
 
-Use the same command: `npx -y getgemini-region-mcp` (stdio transport).
+Use the same command: `npx -y github:lixiaofei162-code/getgemini-region-mcp` (stdio transport).
+
+## Glama
+
+<a href="https://glama.ai/mcp/servers/lixiaofei162-code/getgemini-region-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/lixiaofei162-code/getgemini-region-mcp/badges/card.svg" alt="getgemini-region-mcp MCP server" />
+</a>
+
+You can browse the server's tools and check its quality score on [Glama](https://glama.ai/mcp/servers/lixiaofei162-code/getgemini-region-mcp), and try it online with [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Example prompts
 
