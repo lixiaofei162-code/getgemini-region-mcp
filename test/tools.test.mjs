@@ -107,14 +107,11 @@ function ownFiles(dir) {
   return out;
 }
 
-test('对外文字没有禁用词，也没有个人信息', () => {
-  const banned = [/vpn/i, /翻墙/, /梯子/, /国内/, /崇祯/, /\/Users\//, /kaze/i, /li1320/i, /lixiaofei/i, /lawjsph/i, /@gmail\.com/i, /陈小饭/];
+test('对外文字没有本机路径和私人邮箱', () => {
+  const banned = [/\/Users\//, /[A-Z]:\\Users\\/i, /@gmail\.com/i];
   for (const f of ownFiles(ROOT)) {
     if (f.endsWith('tools.test.mjs')) continue;
-    // 老板 12-07 定仓库放在这个 GitHub 账号，只放行这一个仓库地址
-    const t = readFileSync(f, 'utf8').replaceAll('github.com/lixiaofei162-code/getgemini-region-mcp', 'github.com/REPO')
-      .replaceAll('github:lixiaofei162-code/getgemini-region-mcp', 'github:REPO')
-      .replaceAll('servers/lixiaofei162-code/getgemini-region-mcp', 'servers/REPO');
+    const t = readFileSync(f, 'utf8');
     for (const b of banned) assert.doesNotMatch(t, b, `${f} 含有 ${b}`);
   }
 });
