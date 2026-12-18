@@ -1,5 +1,7 @@
 # Gemini & Antigravity Region Checker (MCP server)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lixiaofei162-code-getgemini-region-mcp-1707fccb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lixiaofei162-code-getgemini-region-mcp-1707fccb)
+
 An MCP server that answers one question for your AI assistant: **can my Google account use Gemini and Google Antigravity in my country, and if the country on my account is wrong, how do I correct it?**
 
 Made by [getgemini.net](https://getgemini.net/).
